@@ -33,7 +33,7 @@
    "level": 0
   },
   "Or": {
-   "day": "2026-12-04",
+   "day": "2026-12-06",
    "level": 0
   },
   "EUR/CHF": {
@@ -42,11 +42,11 @@
   },
   "Bitcoin": {
    "day": "2026-12-06",
-   "level": 1
+   "level": 2
   },
   "Ethereum": {
    "day": "2026-12-06",
-   "level": 2
+   "level": 3
   },
   "Solana": {
    "day": "2026-12-06",
