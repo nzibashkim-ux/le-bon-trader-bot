@@ -42,15 +42,15 @@
   },
   "Bitcoin": {
    "day": "2026-12-19",
-   "level": 0
+   "level": 1
   },
   "Ethereum": {
    "day": "2026-12-19",
-   "level": 2
+   "level": 3
   },
   "Solana": {
    "day": "2026-12-19",
-   "level": 1
+   "level": 2
   }
  },
  "last_summary": "2026-11-24",
